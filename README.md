@@ -82,6 +82,7 @@ I’m a **Junior Web Developer** with a background in **Communication, Media & M
 I build beginner-friendly websites for small businesses that want a clean, professional online presence.
 
 📫 Feel free to connect with me on **LinkedIn** or check out my other projects here on GitHub.
+
 https://www.linkedin.com/in/szirony-z-44669a1b8/
 
 ---
