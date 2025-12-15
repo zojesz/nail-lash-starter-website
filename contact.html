@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Luna Lash & Nails | Contact</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-container">
+      <a href="index.html" class="logo">Luna <span>Lash &amp; Nails</span></a>
+      <nav>
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="contact.html" class="active">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <h1>Contact &amp; Booking</h1>
+        <p>Fill out the form and we’ll get back to you as soon as possible.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container two-column">
+        <div>
+          <h2>Send a Message</h2>
+          <form class="contact-form">
+            <label for="name">Name*</label>
+            <input type="text" id="name" name="name" required>
+
+            <label for="email">Email*</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="service">Preferred Service</label>
+            <select id="service" name="service">
+              <option value="">Select...</option>
+              <option value="classic">Classic Full Set</option>
+              <option value="hybrid">Hybrid Full Set</option>
+              <option value="volume">Light Volume Set</option>
+              <option value="gel-manicure">Gel Manicure</option>
+              <option value="other">Other / Not sure</option>
+            </select>
+
+            <label for="message">Message*</label>
+            <textarea id="message" name="message" rows="4" required></textarea>
+
+            <button type="submit" class="btn primary-btn">Send Message</button>
+          </form>
+        </div>
+        <div>
+          <h2>Studio Details</h2>
+          <p><strong>Location:</strong><br> Demo Street 12, Budapest</p>
+          <p><strong>Email:</strong><br> hello@lunalashnails.com</p>
+          <p><strong>Opening Hours:</strong><br>
+            Mon–Fri: 10:00–18:00<br>
+            Sat: 10:00–14:00<br>
+            Sun: Closed
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <p>&copy; 2025 Luna Lash &amp; Nails. All rights reserved.</p>
+      <p class="footer-small">Demo website template by Zója for portfolio use.</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
